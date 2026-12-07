@@ -5,33 +5,32 @@
 class ClaudeState < Formula
   desc "Lightweight cli for building stateful claude code hooks"
   homepage "https://github.com/kym6464/claude-state"
-  url "https://github.com/kym6464/claude-state/archive/refs/tags/v0.1.5.tar.gz"
-  version "0.1.5"
-  sha256 "1e19b8189954f7b2fcbe43fff6753a514b81fe78f89c4efe8b74c27079f7be5b"
+  url "https://github.com/kym6464/claude-state/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "9b216f23ce6cceb2a456460f3463689f30b360c6c01bcc0be1e71293cf177858"
 
   depends_on "jq"
 
   on_macos do
     on_intel do
-      url "https://github.com/kym6464/claude-state/releases/download/v0.1.5/claude-state-0.1.5-darwin-amd64.tar.gz"
-      sha256 "d009af75dbb77c4892b73895731cd3f4f6fea28bf1d32cb2d8255181304a4e8a"
+      url "https://github.com/kym6464/claude-state/releases/download/v0.2.0/claude-state-0.2.0-darwin-amd64.tar.gz"
+      sha256 "7910fe6378d1bd90050b583b0b9309b5e9b7bd2f8ac069be4df9a78717c1e9b7"
     end
 
     on_arm do
-      url "https://github.com/kym6464/claude-state/releases/download/v0.1.5/claude-state-0.1.5-darwin-arm64.tar.gz"
-      sha256 "d009af75dbb77c4892b73895731cd3f4f6fea28bf1d32cb2d8255181304a4e8a"
+      url "https://github.com/kym6464/claude-state/releases/download/v0.2.0/claude-state-0.2.0-darwin-arm64.tar.gz"
+      sha256 "7910fe6378d1bd90050b583b0b9309b5e9b7bd2f8ac069be4df9a78717c1e9b7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/kym6464/claude-state/releases/download/v0.1.5/claude-state-0.1.5-linux-amd64.tar.gz"
-      sha256 "d009af75dbb77c4892b73895731cd3f4f6fea28bf1d32cb2d8255181304a4e8a"
+      url "https://github.com/kym6464/claude-state/releases/download/v0.2.0/claude-state-0.2.0-linux-amd64.tar.gz"
+      sha256 "7910fe6378d1bd90050b583b0b9309b5e9b7bd2f8ac069be4df9a78717c1e9b7"
     end
 
     on_arm do
-      url "https://github.com/kym6464/claude-state/releases/download/v0.1.5/claude-state-0.1.5-linux-arm64.tar.gz"
-      sha256 "d009af75dbb77c4892b73895731cd3f4f6fea28bf1d32cb2d8255181304a4e8a"
+      url "https://github.com/kym6464/claude-state/releases/download/v0.2.0/claude-state-0.2.0-linux-arm64.tar.gz"
+      sha256 "7910fe6378d1bd90050b583b0b9309b5e9b7bd2f8ac069be4df9a78717c1e9b7"
     end
   end
 
