@@ -6,6 +6,7 @@ class ClaudeState < Formula
   desc "Lightweight cli for building stateful claude code hooks"
   homepage "https://github.com/kym6464/claude-state"
   url "https://github.com/kym6464/claude-state/archive/refs/tags/v0.2.0.tar.gz"
+  version "0.2.0"
   sha256 "9b216f23ce6cceb2a456460f3463689f30b360c6c01bcc0be1e71293cf177858"
 
   depends_on "jq"
