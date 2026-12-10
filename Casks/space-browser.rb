@@ -23,6 +23,6 @@ cask "space-browser" do
            space-browser profiles
            space-browser default <name|email>
       2. Select SpaceBrowser in:
-           System Settings -> Desktop & Dock -> Default web browser
+           \e]8;;x-apple.systempreferences:com.apple.Desktop-Settings.extension\e\\System Settings -> Desktop & Dock -> Default web browser\e]8;;\e\\
   EOS
 end
