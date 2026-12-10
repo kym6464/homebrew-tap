@@ -7,15 +7,10 @@ cask "space-browser" do
   desc "Space-aware macOS default browser router for Chrome with temporary profile switching"
   homepage "https://github.com/kym6464/space-browser"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "SpaceBrowser.app"
   binary "space-browser"
-
-  postflight do
-    lsregister = "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister"
-    system_command lsregister, args: ["-f", "#{appdir}/SpaceBrowser.app"] if File.exist?(lsregister)
-  end
 
   zap trash: "~/.config/space-browser"
 
