@@ -15,7 +15,7 @@ cask "space-browser" do
   zap trash: "~/.config/space-browser"
 
   caveats <<~EOS
-    SpaceBrowser is ad-hoc signed. If macOS blocks it on first launch, install with --no-quarantine or run:
+    SpaceBrowser is ad-hoc signed. Clear the quarantine flag once before first launch:
       xattr -dr com.apple.quarantine #{appdir}/SpaceBrowser.app
 
     Next steps:
