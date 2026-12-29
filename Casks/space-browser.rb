@@ -1,6 +1,6 @@
 cask "space-browser" do
-  version "1.5.0"
-  sha256 "71d2815e0ec7c2e044e1c79dbe59d0597f3d22a1c8fde81a4ec7cd1905a6e6ce"
+  version "1.5.1"
+  sha256 "6f140a3bd1a168ab0021f265b29c3c8eb7f70118b24a23d982563adfeef64d64"
 
   url "https://github.com/kym6464/space-browser/releases/download/v#{version}/SpaceBrowser-#{version}.zip"
   name "SpaceBrowser"
